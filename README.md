@@ -1,8 +1,6 @@
-# Foujaan Javith
+<h1 align="center">Hi, I'm Foujaan Javith</h1> <h3 align="center">Java Full Stack Developer | Backend & Application Development </h3>
 
-<h1 align="center">Hi, I'm Foujaan Javith\</h1> \<h3 align="center">Software Developer | Java Full Stack Developer | Backend & Application Development\</h3>
-
-<p align="center">   Building scalable web applications, backend systems, and practical software solutions. \</p>
+<p align="center">   Building scalable web applications, backend systems, and practical software solutions.</p>
 
 ---
 
