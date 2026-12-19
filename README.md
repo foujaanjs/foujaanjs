@@ -1,8 +1,8 @@
 # Foujaan Javith
 
-\<h1 align="center">Hi, I'm Foujaan Javith\</h1> \<h3 align="center">Software Developer | Java Full Stack Developer | Backend & Application Development\</h3>
+<h1 align="center">Hi, I'm Foujaan Javith\</h1> \<h3 align="center">Software Developer | Java Full Stack Developer | Backend & Application Development\</h3>
 
-\<p align="center">   Building scalable web applications, backend systems, and practical software solutions. \</p>
+<p align="center">   Building scalable web applications, backend systems, and practical software solutions. \</p>
 
 ---
 
@@ -154,16 +154,16 @@ Computer Science Engineering graduate and Software Developer with hands-on exper
 
 ## Connect With Me
 
-\<p align="left">
+<p align="left">
 &#x20; \<a href="[https://github.com/foujaanjs](https://github.com/foujaanjs)">GitHub\</a> |
 &#x20; \<a href="[https://www.linkedin.com/in/foujaan-javith-45b243258/](https://www.linkedin.com/in/foujaan-javith-45b243258/)">LinkedIn\</a> |
 &#x20; \<a href="mailto\:javithfoujaan\@gmail.com">Email\</a>
-\</p>
+</p>
 
 ---
 
-\<p align="center">
+<p align="center">
 &#x20; \<b>Building. Learning. Improving. Delivering.\</b>
 &#x20; \<br/>
 &#x20; Always focused on turning ideas into reliable software solutions.
-\</p>
+</p>
