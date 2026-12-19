@@ -1,96 +1,169 @@
-<h1 align="center">👋 Hey there, I'm Foujaan Javith</h1>
-<h3 align="center">🚀 Java Full-Stack Developer | Problem Solver | Tech Explorer</h3>
+# Foujaan Javith
+
+\<h1 align="center">Hi, I'm Foujaan Javith\</h1> \<h3 align="center">Software Developer | Java Full Stack Developer | Backend & Application Development\</h3>
+
+\<p align="center">   Building scalable web applications, backend systems, and practical software solutions. \</p>
 
 ---
 
-### 💫 About Me
-🎓 **Computer Science Engineering** student at *Er. Perumal Manimekalai College of Engineering, Hosur (CGPA 7.77)*.  
-💻 Passionate about **Java**, **Full-Stack Web Development**, and **Data-Driven Solutions**.  
-🧩 Focused on writing clean, efficient code and learning through hands-on project building.  
-🎯 Currently working through the **Kodnest Java Full Stack Developer Program** — mastering backend and frontend integration.
+## About Me
+
+Computer Science Engineering graduate and Software Developer with hands-on experience in full-stack application development, backend engineering, and application deployment.
+
+- 🎓 B.E. Computer Science and Engineering graduate from **Er. Perumal Manimekalai College of Engineering, Hosur** (CGPA: 7.77).
+- 💼 Former **Software Developer at Engloray Tech Group**, contributing to web applications, mobile applications, backend systems, and business solutions.
+- 💻 Experienced in developing applications using **Java, Spring Boot, React.js, React Native, TypeScript, and MySQL**.
+- 🚀 Developed and contributed to production projects, including a job recruitment platform, Learning Management System, and corporate websites.
+- ⚙️ Familiar with REST API integration, database management, authentication, Linux server environments, and application deployment.
+- 📚 Completed **KodNest Java Full Stack Development Program** (May 2025 – February 2026).
+- 🎯 Interested in software engineering, backend development, scalable applications, and DevOps practices.
 
 ---
 
-### 🧠 Tech Stack
+## Technical Skills
 
-#### 💻 Languages
-`Java` • `JavaScript` • `HTML5` • `CSS3` • `SQL`
+### Programming Languages
 
-#### ⚙️ Frameworks & Tools
-`Spring Boot` • `React.js` • `Node.js` • `Express.js` • `Bootstrap` • `Tailwind CSS` • `TypeScript.Js`
+`Java` `JavaScript` `TypeScript` `SQL` `HTML5` `CSS3`
 
-#### 🗃️ Databases
-`MySQL` • `MongoDB` • `PostgreSQL` • `Oracle`
+### Backend Development
 
-#### 🧰 Dev Tools
-`VS Code` • `IntelliJ IDEA` • `Eclipse` • `Git` • `Docker` • `MySQL Workbench` • `Power BI`
+`Java` `Spring Boot` `Spring Security` `Spring Data JPA` `REST APIs` `Node.js` `Express.js`
 
----
+### Frontend & Mobile Development
 
-### 💼 Work Experience
+`React.js` `React Native` `Expo` `TypeScript` `Bootstrap` `Tailwind CSS`
 
-**Software Development Intern** — *Wimate Technology*  
-📆 *Aug 2024 – Sep 2024*  
-- Built responsive UI components using **HTML5, CSS3, and PHP**.  
-- Optimized **MySQL queries** by 40% using indexing and restructuring.  
-- Replaced manual processes with a fully automated digital workflow.  
+### Databases
 
-**Deloitte Australia – Data Analytics Job Simulation (Forage)**  
-📆 *June 2025*  
-- Created interactive dashboards in **Tableau** and **Excel** to analyze business data.  
-- Conducted forensic data analysis and classification for business insights.  
+`MySQL` `MongoDB` `PostgreSQL` `Oracle`
 
-**Java Full Stack Developer Trainee — Kodnest**  
-📆 *May 2025 – Present*  
-- Learning **Core Java**, **DSA**, **Spring Boot**, and **React.js**.  
-- Developing end-to-end Java web applications using REST APIs and MySQL.  
+### DevOps & Deployment
+
+`Docker` `Git` `GitHub` `Linux` `Ubuntu` `Nginx` `Maven` `VPS Deployment`
+
+### Development Tools
+
+`IntelliJ IDEA` `VS Code` `Eclipse` `Postman` `MySQL Workbench`
 
 ---
 
-### 🚀 Featured Projects
+## Professional Experience
 
-🌐 **[Personal Portfolio Website](https://github.com/foujaanjs/PortFolio1)**  
-> A responsive personal portfolio built with **HTML**, **CSS**, and **JavaScript**, showcasing my skills, experience, and projects.  
-> Includes animations, contact form integration, and GitHub/LinkedIn links.
+### Software Developer — Engloray Tech Group
 
-🧾 **[To-Do List App](https://github.com/foujaanjs/task)**  
-> A task management app using **React.js** and **Local Storage** for data persistence.  
-> Demonstrates CRUD operations, modular component design, and state management.  
+**August 2025 – August 2026**
 
-🎓 **[Student Grade Tracker (Java)](https://github.com/foujaanjs/StudentGradeTracker)**  
-> A Java console project implementing **OOP**, **Collections**, and **File Handling** to manage student grades efficiently.
+- Developed and maintained full-stack web applications and mobile application solutions.
+- Built backend services and RESTful APIs using Java, Spring Boot, Spring Security, and Spring Data JPA.
+- Developed responsive frontend interfaces using React.js, React Native, and TypeScript.
+- Designed and integrated MySQL databases to support application functionality and data management.
+- Contributed to the development of recruitment platforms, Learning Management Systems (LMS), and corporate websites.
+- Implemented authentication, authorization, and role-based access control.
+- Managed application deployment and production environments using Ubuntu, Linux, Docker, and Nginx.
+- Performed debugging, testing, integration, and maintenance of software applications.
 
----
+### Software Development Intern — Wimate Technology
 
-### 🧾 Certifications
+**August 2024 – September 2024**
 
-🏅 **Data Analytics** – *ICT Academy (Infosys)*  
-🏅 **MERN Stack Developer** – *Hero Vired*  
-🏅 **AI/ML Course** – *Masterclass by Novi Tech R&D Pvt Ltd*  
-🏅 **Neural Networks** – *VEI Technology (Infosys)*  
-🏅 **Java (Basic) Skills Certification** – *HackerRank*  
-🏅 **Java Foundations** – *Oracle Learning Explorer*  
-🏅 **Java Course Completion** – *SoloLearn*
+- Contributed to web development activities and responsive user interface implementation.
+- Worked with HTML, CSS, PHP, and MySQL.
+- Gained practical experience in database operations and web application development.
 
----
+### Deloitte Australia — Data Analytics Job Simulation (Forage)
 
-### 🧠 Developer Philosophy
-> “Write code that not only works — but teaches you something new.”  
-> I believe in learning through building, consistency, and curiosity.  
+**June 2025**
 
----
-
-### 📫 Connect With Me
-💻 **GitHub:** [https://github.com/foujaanjs](https://github.com/foujaanjs)  
-🌐 **LinkedIn:** [https://www.linkedin.com/in/foujaan-javith-45b243258/](https://www.linkedin.com/in/foujaan-javith-45b243258/)  
-📧 **Email:** [javithfoujaan@gmail.com](mailto:javithfoujaan@gmail.com)
+- Completed a practical data analytics job simulation.
+- Worked on business data analysis, classification, and data-driven insights.
+- Created analytical dashboards using Tableau and Excel.
 
 ---
 
-### ⚡ Fun Fact
-When I’m not coding, I enjoy exploring UI design, cybersecurity concepts, and learning about new tech trends.  
-I’m always curious about *how things work under the hood* — whether in code or life.
+## Featured Projects
+
+### 1. Garuda Career — Job Recruitment Platform
+
+**Technologies:** Java, Spring Boot, React Native, TypeScript, MySQL, REST APIs, Expo
+
+- Developed a job recruitment platform connecting job seekers and recruiters.
+- Implemented backend services, REST API integrations, and database operations.
+- Worked on authentication, job search, applications, saved jobs, recruiter features, and administrative functionality.
+- Contributed to mobile application development and production deployment.
+
+### 2. Education LMS — Learning Management System
+
+**Technologies:** Java, Spring Boot, React, MySQL, REST APIs
+
+- Contributed to the development of a web-based Learning Management System.
+- Worked on role-based functionality for students, parents, mentors, and administrators.
+- Developed and integrated frontend and backend application modules.
+- Worked with database management, API integration, and deployment environments.
+
+### 3. SKYi Builders & Developers — Corporate Website
+
+**Technologies:** Web Development, Frontend Development, Hosting & Deployment
+
+- Designed and developed a professional website for a real estate development company.
+- Implemented website pages and responsive user interfaces.
+- Managed website hosting, domain configuration, and live deployment.
+
+**Live Website:** [https://www.skyibuildersanddevelopers.com/](https://www.skyibuildersanddevelopers.com/)
+
+### 4. Engloray Corporate Website
+
+**Technologies:** Web Development, Frontend Development, Deployment
+
+- Contributed to corporate website development and implementation.
+- Worked on presenting company services, business solutions, and digital offerings.
+
+### 5. Personal Portfolio Website
+
+**Technologies:** HTML, CSS, JavaScript
+
+- Developed a responsive personal portfolio to showcase technical skills and projects.
+- Implemented interactive sections and frontend components.
+
+**Repository:** [https://github.com/foujaanjs/PortFolio1](https://github.com/foujaanjs/PortFolio1)
 
 ---
 
-<h3 align="center">✨ Thanks for visiting my profile — let's build something amazing together! ✨</h3>
+## Training & Certifications
+
+- **Java Full Stack Development** — KodNest (May 2025 – February 2026)
+- **MERN Stack Developer** — Hero Vired
+- **Introduction to Data Warehouse Testing** — Infosys
+- **Understanding and Interpreting Neural Networks for Responsible Decision-Making** — Vel Tech
+- **AI/ML Masterclass** — Novi Tech R&D Pvt. Ltd.
+- **Java Programming Certifications** — HackerRank, Oracle Learning Explorer, and SoloLearn
+
+---
+
+## Areas of Interest
+
+- Full Stack Software Development
+- Java Backend Engineering
+- REST API Development & Integration
+- Database Design and Management
+- Mobile Application Development
+- Cloud Infrastructure & DevOps
+- Application Security and System Design
+
+---
+
+## Connect With Me
+
+\<p align="left">
+&#x20; \<a href="[https://github.com/foujaanjs](https://github.com/foujaanjs)">GitHub\</a> |
+&#x20; \<a href="[https://www.linkedin.com/in/foujaan-javith-45b243258/](https://www.linkedin.com/in/foujaan-javith-45b243258/)">LinkedIn\</a> |
+&#x20; \<a href="mailto\:javithfoujaan\@gmail.com">Email\</a>
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<b>Building. Learning. Improving. Delivering.\</b>
+&#x20; \<br/>
+&#x20; Always focused on turning ideas into reliable software solutions.
+\</p>
