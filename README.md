@@ -154,21 +154,18 @@ Computer Science Engineering graduate and Software Developer with hands-on exper
 
 ## Connect With Me
 
-\<p align="center">   \<a href="[https://github.com/foujaanjs](https://github.com/foujaanjs)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="[https://www.linkedin.com/in/foujaan-javith-45b243258/](https://www.linkedin.com/in/foujaan-javith-45b243258/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="mailto\:javithfoujaan\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>   \</a> \</p>
+<p align="center">   <a href="https://github.com/foujaanjs">     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>   </a>   <a href="https://www.linkedin.com/in/foujaan-javith-45b243258/">     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>   </a>   <a href="mailto:javithfoujaan@gmail.com">     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>   </a> </p>
 
-\<p align="center">   \<b>GitHub:\</b> \<a href="[https://github.com/foujaanjs](https://github.com/foujaanjs)">foujaanjs\</a>\<br/>   \<b>LinkedIn:\</b> \<a href="[https://www.linkedin.com/in/foujaan-javith-45b243258/](https://www.linkedin.com/in/foujaan-javith-45b243258/)">Professional Profile\</a>\<br/>   \<b>Email:\</b> \<a href="mailto\:javithfoujaan\@gmail.com">javithfoujaan\@gmail.com\</a> \</p>
-
----
+<p align="center">   <b>GitHub:</b> <a href="https://github.com/foujaanjs">foujaanjs</a><br/>   <b>LinkedIn:</b> <a href="https://www.linkedin.com/in/foujaan-javith-45b243258/">Professional Profile</a><br/>   <b>Email:</b> <a href="mailto:javithfoujaan@gmail.com">javithfoujaan@gmail.com</a> </p>
 
 ## Professional Motto
 
-\<p align="center">
-&#x20; \<i>"Building reliable solutions through code, creativity, and continuous improvement."\</i>
-\</p>
+<p align="center">
+  <i>"Building reliable solutions through code, creativity, and continuous improvement."</i>
+</p>
 
-\<p align="center">
-&#x20; \<b>Thanks for visiting my GitHub profile!\</b>
-&#x20; \<br/>
-&#x20; Always open to learning, collaborating, and building meaningful software.
-\</p>
-
+<p align="center">
+  <b>Thanks for visiting my GitHub profile!</b>
+  <br/>
+  Always open to learning, collaborating, and building meaningful software.
+</p>
